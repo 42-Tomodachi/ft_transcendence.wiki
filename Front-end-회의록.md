@@ -21,10 +21,9 @@
 <br>
 
 **3. 참고자료 링크**
-[벨로퍼트와 함께하는 모던 리액트](https://react.vlpt.us).
-
 <br>
-
+[벨로퍼트와 함께하는 모던 리액트](https://react.vlpt.us).
+<br>
 [ZeroCho 자바스크립트강좌](https://www.youtube.com/watch?v=2yGhb-z8VTQ&list=PLcqDmjxt30RvEEN6eUCcSrrH-hKjCT4wt).
  
 </div>
