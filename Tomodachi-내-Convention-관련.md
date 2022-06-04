@@ -14,7 +14,3 @@
 - 최초 main브랜치에서 FE-main, BE-main으로 분기해서 팀별 main 브랜치에 pr
 - 각 main 브랜치에 pr할 때는 branch rule이 적용이 되있어야 함
 - ``
-
-## code convention [BE]
-
-## code convection [FE]
