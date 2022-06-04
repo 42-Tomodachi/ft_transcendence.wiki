@@ -9,7 +9,7 @@
 **2. 회의 내용**
 - 리액트 To Do List 제작.(숙련도 향상 목적)
 - useEffect를 사용하여 마운트/언마운트/업데이트시 할 작업 설정까지. (필수지식 학습)
-- javascript 기초 학습 (junselee)
+- javascript 기초 학습 && 복습(recap)
 - styled-components 라이브러리 이해
 - 기능별로 디렉토리 구조 분류(예정)
 - Context API를 통한 전역관리(or 리덕스)
