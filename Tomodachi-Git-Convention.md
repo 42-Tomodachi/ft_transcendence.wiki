@@ -1,7 +1,7 @@
 # ft_transcendence Convention
 > 프로젝트 협업에 필요한 최소한의 convention 규칙
 
-## 1. git commit convection
+## git commit convection
 
 - `[FE / BE {#이슈넘버}] {커밋 타입}: {내용}`
 - ex. `[FE #13] chore: init commit`
@@ -17,7 +17,7 @@
 - Rename: 파일 혹은 폴더명을 수정하거나 위치(경로)를 변경
 - Remove: 파일을 삭제하는 작업만 수행
 
-## 2. git branch convection
+## git branch convection
 - 최초 main브랜치에서 FE-main, BE-main으로 분기해서 팀별 main 브랜치에 pr
 - 각 main 브랜치에 pr할 때는 branch rule이 적용이 되있어야 함
 - `FE / BE-{#이슈넘버}-{기능}`
