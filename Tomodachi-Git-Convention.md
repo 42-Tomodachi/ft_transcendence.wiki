@@ -16,6 +16,8 @@
 - Docs: 코드가 아닌 문서를 수정한 경우
 - Rename: 파일 혹은 폴더명을 수정하거나 위치(경로)를 변경
 - Remove: 파일을 삭제하는 작업만 수행
+### 참고 링크
+[참고 블로그 글](https://overcome-the-limits.tistory.com/entry/%ED%98%91%EC%97%85-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-git-%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
 ## git branch convection
 - 최초 main브랜치에서 FE-main, BE-main으로 분기해서 팀별 main 브랜치에 pr
