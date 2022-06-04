@@ -1,5 +1,9 @@
 ## 2022-06-04(토) 회의록
 
+<details open>
+<summary>open/close</summary>
+<div markdown="1">
+
 **1. 회의 주제**
 - 제작에 필요한 필수 지식.
 - 제작 흐름 간단 정리.
@@ -13,3 +17,12 @@
 - styled-components 라이브러리 이해
 - 기능별로 디렉토리 구조 분류(예정)
 - Context API를 통한 전역관리(or 리덕스)
+
+<br>
+
+3. 참고자료 링크
+[벨로퍼트와 함께하는 모던 리액트](https://react.vlpt.us).
+[ZeroCho 자바스크립트강좌](https://www.youtube.com/watch?v=2yGhb-z8VTQ&list=PLcqDmjxt30RvEEN6eUCcSrrH-hKjCT4wt).
+ 
+</div>
+</details>
