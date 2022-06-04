@@ -15,3 +15,4 @@
 - 관련 링크
   - nest.js 강의 https://www.youtube.com/watch?v=3JminDpCJNE&ab_channel=JohnAhn
   - 웹 서비스의 흐름 강의 https://www.youtube.com/watch?v=4Sfned8HLzk
+  - 생활코딩 Node.js 강의 https://opentutorials.org/course/3332
