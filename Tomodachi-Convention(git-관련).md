@@ -7,8 +7,6 @@
 - ex. `[FE #13] chore: init commit`
 
 ### 커밋 타입 
-- (기본): feat, chore, fix, refactor 
-- (추가): ...
 - Feat: 새로운 기능 추가
 - Fix: 버그 수정
 - Refactor: 코드 리팩토링
