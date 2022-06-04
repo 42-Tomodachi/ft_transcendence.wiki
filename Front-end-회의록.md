@@ -28,3 +28,23 @@
  
 </div>
 </details>
+
+## 2022-06-07(화) 회의록
+
+<details>
+<summary>open/close</summary>
+<div markdown="1">
+
+**1. 회의 주제**
+
+<br>
+
+**2. 회의 내용**
+
+<br>
+
+**3. 참고**
+
+</div>
+</details>
+
