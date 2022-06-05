@@ -13,7 +13,18 @@ JavaScript의 단점을 개선하기 위해 만들어졌다.
 `JavaScript`의 이런 특성은 변수의 유연한 사용이 가능하다는 장점이 있지만, <br>
 예기치 못한 에러를 유발하고 에러를 런타임에 알 수 밖에 없다는 단점이 있어 <br>
 프로젝트의 단위가 커질수록 더욱 유지보수 하기가 어려워진다는 점은 <br>
-동적 타입의 장점보다는 단점을 더욱 부각시키게 되었다. <br> <br>
+동적 타입의 장점보다는 단점을 더욱 부각시키게 되었다. <br>
+```javascript
+// 인자 a와 b를 더하는 함수
+function sum(a, b) {
+  return a + b;
+}
+
+sum(10, 20); // 결과 30, 정상 작동
+sum('10', '20'); // 결과 '1020', 예기치 못한 동작 발생
+
+```
+<br>
 
 `JavaScript`에 정적 타입 개념을 도입하여 이러한 단점을 해결한 것이 바로 TypeScript이다. <br>
 `TypeScript`는 변수에 타입을 설정할 수 있으며 (정적 타입) <br>
@@ -22,6 +33,18 @@ JavaScript의 단점을 개선하기 위해 만들어졌다.
 코드의 예기치 못한 에러의 발생을 줄이고 <br>
 에러 발생 시 이를 컴파일 타임에 알 수 있다는 장점이 있다. <br>
 ~~Better the devil you know (아는 악마가 낫다).~~ <br>
+
+```javascript
+// 인자 a와 b를 더하는 함수 (TypeScript)
+function sum(a: number, b: number) {
+  return a + b;
+}
+
+sum(10, 20); // 결과 30, 정상 작동
+sum('10', '20'); // 컴파일 에러: '10'은 number에 할당될 수 없습니다.
+
+```
+
 
 ### 참고 링크
 [유튜브 영상](https://www.youtube.com/watch?v=xkpcNolC270&ab_channel=%EC%BD%94%EB%94%A9%EC%95%A0%ED%94%8C)
