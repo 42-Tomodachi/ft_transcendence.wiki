@@ -1,5 +1,5 @@
-# ft_transcendence Convention
-> 프로젝트 협업에 필요한 최소한의 convention 규칙
+# ft_transcendence git convention
+> 프로젝트 협업에 필요한 최소한의 git convention 규칙
 
 ## git commit convection
 
