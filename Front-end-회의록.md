@@ -30,11 +30,9 @@
 
 <br>
 
-**3. 참고**
-<br>
-[벨로퍼트와 함께하는 모던 리액트](https://react.vlpt.us).
-<br>
-[ZeroCho 자바스크립트강좌](https://www.youtube.com/watch?v=2yGhb-z8VTQ&list=PLcqDmjxt30RvEEN6eUCcSrrH-hKjCT4wt).
+## 3. 참고
+- [벨로퍼트와 함께하는 모던 리액트](https://react.vlpt.us).
+- [ZeroCho 자바스크립트강좌](https://www.youtube.com/watch?v=2yGhb-z8VTQ&list=PLcqDmjxt30RvEEN6eUCcSrrH-hKjCT4wt).
  
 </div>
 </details>
