@@ -102,14 +102,14 @@
 
 ## 2. 회의 내용
 ### 상황공유
-- junselee
-    - todo-list 관련한 crud동작이해
+- dhyeon
+    - 로그인화면 제작 & jason-server 오픈
 - mosong
     - 벨로퍼트 todo-list파트 완료 & webserv 프로젝트 병행
 - sgang
     - react 개념 반복 & irc 프로젝트 병행
-- dhyeon
-    - 로그인화면 제작 & jason-server 오픈
+- junselee
+    - todo-list 관련 crud동작 이해
 
 ### 업무분담
 - 공통
