@@ -1,6 +1,6 @@
 # 2022-06-04(토) 1차 회의록
 
-<details open>
+<details>
 <summary>open/close</summary>
 <div markdown="1">
 
@@ -39,19 +39,49 @@
 
 ## 2022-06-07(화) 회의록
 
-<details>
+<details open>
 <summary>open/close</summary>
 <div markdown="1">
 
-**1. 회의 주제**
+## 1. 회의 주제
+- 현황공유.
+- 단기목표.
 
 <br>
 
-**2. 회의 내용**
+## 2. 회의 내용
+### 현황공유
+- junselee
+    - 리액트 crud기초 & 스타일컴포넌츠 1회 실습 (반복숙달 필요)
+    - 콘솔로그로 자바스크립트 기초문법이나 동작 확인 (반복숙달 필요)
+    - exam05 리트라이
+- mosong
+    - 벨로퍼트는 커스텀 훅 직전까지 학습.
+    - 웹서브 프로젝트 이번주완성을 목표로 병행.
+- sgang
+    - 벨로퍼트 16강까지 반복 숙달.
+    - 리액트 최적화에 대한 고민 (리렌더링 등)
+- dhyeon
+    - UI디자인 색변경 고려.
+    - 기본적인 세팅과 템플릿 구성하는것까지 진행예정.
+
+### 단기 목표
+
+- 기본적인 세팅과 템플릿 구성
+- 42OAuth로 인가코드 받아와서 라우팅.
+
+> 리액트 기본환경세팅은 yarn을 사용합니다. 이모션, 라우터, 돔은 기본적으로 설치하고, 브라우저마다 기본 마진값등이 들어가 있을 수 있어서 리셋css꼭 적용해줍시다! vscode 저장할때 자동포맷팅 설정할수있습니다. mvc패턴으로 구성합니다.
 
 <br>
 
-**3. 참고**
+## 3. 참고
+- [벨로퍼트와 함께하는 모던 리액트](https://react.vlpt.us).
+- [벨로퍼트와 함께하는 모던 자바스크립트](https://learnjs.vlpt.us/basics/).
+- [리액트를 다루는 기술 웹문서](https://thebook.io/080203/).
+
+## 3. 책추천
+- [앱성능 최적화 기법](http://www.kyobobook.co.kr/product/detailViewKor.laf?mallGb=KOR&ejkGb=KOR&barcode=9791186710609).
+ 
 
 </div>
 </details>
