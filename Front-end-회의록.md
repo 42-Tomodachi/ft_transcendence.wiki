@@ -1,4 +1,4 @@
-# 2022-06-04(토) 1차 회의록
+## 2022-06-04(토) 1차 회의록
 
 <details>
 <summary>open/close</summary>
@@ -37,7 +37,7 @@
 </div>
 </details>
 
-# 2022-06-07(화) 2차 회의록
+## 2022-06-07(화) 2차 회의록
 
 <details>
 <summary>open/close</summary>
@@ -88,7 +88,7 @@
 </div>
 </details>
 
-# 2022-06-08(수) 3차 회의록
+## 2022-06-08(수) 3차 회의록
 
 <details open>
 <summary>open/close</summary>
