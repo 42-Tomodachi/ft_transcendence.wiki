@@ -16,3 +16,27 @@
   - nest.js 강의 https://www.youtube.com/watch?v=3JminDpCJNE&ab_channel=JohnAhn
   - 웹 서비스의 흐름 강의 https://www.youtube.com/watch?v=4Sfned8HLzk
   - 생활코딩 Node.js 강의 https://opentutorials.org/course/3332
+
+<br>
+
+## 2022-06-07(화) 회의록
+**1. 회의 주제**
+- 프로젝트의 기본적인 것들을 결정하기.
+- 첫 구현 목표 결정하기.
+
+<br>
+
+**2. 회의 내용**
+- 서버는 AWS를 사용하기로 결정.
+  - dhyeon님이 AWS 코인을 보유, 추후 필요하다면 사용 가능하다고 하심.
+  - 일단은 간단하게 jihokim님이 AWS 서버를 만들어보시겠다고 함.
+- 첫 구현 목표는 로그인 UI로 결정.
+- REST API 명세는 dhyeon님이 작성하신 것을 토대로 사용.
+- 백엔드가 먼저 완료되어야 프론트가 작업이 가능하기에 최소 6월 9일 (목) 까지는
+로그인 UI에 필요한 백엔드 작업이 완료되어야 함.
+  - 작업 분배
+    - kankim, seungyel: 42 OAuth 기능 구현.
+    - jihokim: AWS 서버 구축. 
+    - ulee: socket.io 라이브러리에 대해 공부.
+- 앞으로 질문과 답변에 슬랙 말고 Discussion이라는 GitHub의 기능 사용하기로 결정.
+- 내일(7월 8일) 10시 에도 회의 참여 바람.
