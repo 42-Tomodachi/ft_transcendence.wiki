@@ -3,7 +3,7 @@
 - [FE Code Convention](https://github.com/42-Tomodachi/ft_transcendence/wiki/FrontEnd-Code-Convention)
 ###  BE
 - [BE Code Convention](https://github.com/42-Tomodachi/ft_transcendence/wiki/Backend-Code-Convention)
-- [DB 설계](https://github.com/42-Tomodachi/ft_transcendence/wiki/API-%EC%84%A4%EA%B3%84)
+- [DB 설계](https://github.com/42-Tomodachi/ft_transcendence/wiki/DB-%EC%84%A4%EA%B3%84)
 - [Nest.js](https://github.com/42-Tomodachi/ft_transcendence/wiki/Nest.js)
 ###  Common
 - [Git Convention](https://github.com/42-Tomodachi/ft_transcendence/wiki/Tomodachi-Git-Convention)
