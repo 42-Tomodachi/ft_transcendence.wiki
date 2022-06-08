@@ -1,12 +1,12 @@
 <h3><a href="https://github.com/42-Tomodachi/ft_transcendence/wiki">Home</a></h3>
-<h3>BE</h3>
-<ul>
-  <li><a href="https://github.com/42-Tomodachi/ft_transcendence/wiki/Backend-Code-Convention">Code Convention</a></li>
-  <li><a href="https://github.com/42-Tomodachi/ft_transcendence/wiki/Nest.js">Nest.js</a></li>
-</ul>
 <h3>FE</h3>
 <ul>
-  <li><a href="https://github.com/42-Tomodachi/ft_transcendence/wiki/FrontEnd-Code-Convention">Code Convention</a></li>
+  <li><a href="https://github.com/42-Tomodachi/ft_transcendence/wiki/FrontEnd-Code-Convention">FE Code Convention</a></li>
+</ul>
+<h3>BE</h3>
+<ul>
+  <li><a href="https://github.com/42-Tomodachi/ft_transcendence/wiki/Backend-Code-Convention">BE Code Convention</a></li>
+  <li><a href="https://github.com/42-Tomodachi/ft_transcendence/wiki/Nest.js">Nest.js</a></li>
 </ul>
 <h3>Common</h3>
 <ul>
