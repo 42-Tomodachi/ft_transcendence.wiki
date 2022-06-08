@@ -37,7 +37,7 @@
 </div>
 </details>
 
-## 2022-06-07(화) 회의록
+# 2022-06-07(화) 2차 회의록
 
 <details open>
 <summary>open/close</summary>
