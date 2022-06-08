@@ -39,7 +39,7 @@
 
 # 2022-06-07(화) 2차 회의록
 
-<details open>
+<details>
 <summary>open/close</summary>
 <div markdown="1">
 
@@ -88,3 +88,42 @@
 </div>
 </details>
 
+# 2022-06-08(수) 3차 회의록
+
+<details open>
+<summary>open/close</summary>
+<div markdown="1">
+
+## 1. 회의 주제
+- 상황공유
+- 업무분담
+
+<br>
+
+## 2. 회의 내용
+### 상황공유
+- junselee
+    - todo-list 관련한 crud동작이해
+- mosong
+    - 벨로퍼트 todo-list파트 완료 & webserv 프로젝트 병행
+- sgang
+    - react 개념 반복 & irc 프로젝트 병행
+- dhyeon
+    - 로그인화면 제작 & jason-server 오픈
+
+### 업무분담
+- 공통
+    - OAuth
+- 개인
+    - dhyeon : context API 구현
+    - mosong : 최초 로그인페이지 구현
+    - sgang : 프로필상태창 구현
+    - junselee : 2차인증활성화창 구현.
+
+<br>
+
+> 피그마로 디자인된 UI를 팀원이 하나씩 분담하여 구현합니다. 목표기간은 6월12일까지이고 jason-server를 활용하여 예상동작을 테스트합니다. 깃허브 프로젝트페이지에 각자의 진행과정을 공유합니다.
+
+
+</div>
+</details>
