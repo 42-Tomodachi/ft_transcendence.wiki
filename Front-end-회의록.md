@@ -90,7 +90,7 @@
 
 ## 2022-06-08(수) 3차 회의록
 
-<details open>
+<details>
 <summary>open/close</summary>
 <div markdown="1">
 
@@ -123,6 +123,48 @@
 <br>
 
 > 피그마로 디자인된 UI를 팀원이 하나씩 분담하여 구현합니다. 목표기간은 6월12일까지이고 jason-server를 활용하여 예상동작을 테스트합니다. 깃허브 프로젝트페이지에 각자의 진행과정을 공유합니다.
+
+
+</div>
+</details>
+
+## 2022-06-09(목) 4차 회의록
+
+<details open>
+<summary>open/close</summary>
+<div markdown="1">
+
+## 1. 회의 주제
+- 상황공유 및 코드리뷰 
+- 업무분담
+
+<br>
+
+## 2. 회의 내용
+### 상황공유 및 코드리뷰
+- dhyeon
+    - ContextAPI 끝나는대로 피그마 UI 제작예정.
+- mosong
+    - 코드리뷰 : 간격조정할때 CSS속성 position값이 absolute로 되어있는것들 수정 후 간격 재조정 필요.
+    - 최초로그인페이지 스타일적용 끝나는대로 기능구현.
+- sgang
+    - 허리부상으로 프로필상태창 미제작.
+    - 상태호전되면 제작참여.
+- junselee
+    - 코드리뷰 : CSS속성 hover사용은 재고. text에 대해서는 p태그로 수정. 태그간 간격조정은 마진값으로 수정. 저장시 자동포맷팅 vscode 설정(prrettier).
+    - 피드백 내용 수정끝나는대로 기능구현.
+### 업무분담
+- 공통
+    - OAuth
+- 개인
+    - dhyeon : context API 구현 완료 후 UI제작
+    - mosong : 최초 로그인페이지 스타일적용 & 기능구현
+    - sgang : 프로필상태창 구현
+    - junselee : 피드백받은 내용들 수정 & 기능구현
+
+<br>
+
+> 금요일은 회의가 없습니다. 목표기간은 6월12일까지 jason-server를 활용하여 기능구현 테스트까지 완료하는것을 최선으로 OAuth 작업과 병행합니다.
 
 
 </div>
