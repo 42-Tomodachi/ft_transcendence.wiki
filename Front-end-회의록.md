@@ -130,7 +130,7 @@
 
 ## 2022-06-09(목) 4차 회의록
 
-<details open>
+<details>
 <summary>open/close</summary>
 <div markdown="1">
 
@@ -166,6 +166,46 @@
 
 > 금요일은 회의가 없습니다. 목표기간 6월12일까지 jason-server를 활용하여 기능구현 테스트까지 완료하는것을 최선으로 OAuth 작업과 병행합니다.
 
+
+</div>
+</details>
+
+## 2022-06-11(토) 5차 회의록
+
+<details open>
+<summary>open/close</summary>
+<div markdown="1">
+
+## 1. 회의 주제
+- 상황공유 및 코드리뷰 
+- 업무분담
+
+<br>
+
+## 2. 회의 내용
+### 상황공유 및 코드리뷰
+- dhyeon
+    - ContextAPI 구현 딜레이, 주말에 완료계획중.
+- mosong
+    - 개인일정으로인한 회의 미참여.
+- sgang
+    - 허리부상 회복중, 내일부터 참여계획중.
+- junselee
+    - axios 활용해서 jason-server와 데이터 주고받기 테스트 1차완료. 
+    - 코드리뷰 : useState로 데이터를 관리중인 SubText태그관련 처리를, 입력이 발생할때 비워지도록 수정.
+
+### 업무분담
+- 공통
+    - OAuth
+- 개인
+    - dhyeon : context API 구현 완료 & 템플릿 구성 완료
+    - mosong : 최초 로그인페이지 스타일적용 & 기능구현
+    - sgang : 프로필상태창 구현
+    - junselee : 피드백내용 수정 후, 42oauth 관련 동작 실험(새로 리액트앱 생성) & 토큰관리(세션, 쿠키) 자료조사
+
+<br>
+
+> 일요일은 회의가 없습니다. 다음회의인 6월13일 월요일까지 개인&공통업무 완수를 우선으로 진행합니다. 2차인증활성창에서 인증코드 입력 후 확인버튼을 어떻게 처리할것인지로 토의가 있었습니다. 확인버튼의 경우 sumit타입으로 처리하지않고 button타입으로 처리합니다. 버튼의 border 적용이슈나 width, height반영이슈는 현재 dhyeon님 로컬에 수정되어있고 곧 반영될 예정입니다.
 
 </div>
 </details>
