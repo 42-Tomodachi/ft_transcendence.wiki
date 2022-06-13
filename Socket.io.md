@@ -152,7 +152,7 @@ socket.io에서도 이를 지원하여 `socket.io`를 사용할 시
 
 <br>
 
-### WebSocket이 있음에도 Socket.io를 사용해야 하는 이유
+### WebSocket이 있음에도 여전히 Socket.io를 사용하는 이유
 
 WebSocket은 서버와 클라이언트간의 소켓 연결과 이를 이용한 `통신만` 가능합니다.
 
