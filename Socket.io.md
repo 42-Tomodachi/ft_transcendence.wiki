@@ -157,7 +157,7 @@ socket.io에서도 이를 지원하여 `socket.io`를 사용할 시
 
 ### WebSocket이 있음에도 여전히 Socket.io를 사용하는 이유
 
-WebSocket은 서버와 클라이언트간의 소켓 연결과 이를 이용한 `통신만` 가능합니다.
+WebSocket 모듈에는 서버와 클라이언트간의 소켓 연결과 이를 이용한 `통신기능만` 존재합니다.
 
 WebSocket을 이용하여 
 
@@ -167,6 +167,6 @@ WebSocket을 이용하여
 
 직접 해당 로직을 작성해야합니다.
 
-하지만 socket.io를 이용하면 NameSpace, rooms등의 기능을 이용하면
+하지만 socket.io에는 NameSpace, rooms등의 기능이 있어서 이를 이용하면
 
-로직 작성 없이도 이러한 기능을 편리하게 이용할 수 있습니다.
+로직 작성 없이도 언급한 기능들을 편리하게 사용할 수 있습니다.
