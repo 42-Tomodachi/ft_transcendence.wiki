@@ -74,3 +74,15 @@
 - 진행중인 webserv 이번 주 내로 마무리 될 것 같다. (jihokim)
 - 매 주 토요일에 모여서 한 주의 달성 계획을 세우면 좋을 것 같다. (kankim)
 - 조만간 ulee가 socket.io 예제 강의를 해주는 시간이 있으면 좋을 것 같다. (jihokim)
+
+<br>
+
+## 2022-06-14(화) 회의록
+
+**회의 내용**
+- `kankim:` 스웨거 사용법 공부 중.
+- `jihokim:` AWS 도커라이징 및 자동배포 준비중인데, 오류가 생겨 해결 중. [이슈 보기](https://github.com/42-Tomodachi/ft_transcendence/discussions/14)
+- `kankim:` 17, 18, 19일 (금토일)에 가족 행사가 있어서 회의 및 프로젝트 참여가 힘들 듯 하다.
+- `kankim:` 조만간 로그인 구현 코드에 JWT 토큰 기능 추가하여 github에 업로드 하겠음.
+- `jihokim:` github 브랜치 머지 프로세스는 `각자 브랜치 -> BE-dev -> BE-main -> main` 순임.
+- `ulee:` socket.io 구현을 위해 프론트와 백앤드의 상호작용 프로세스를 알아야 할 것 같은데, dhyeon님이 socket.io사용 경험이 있다 하셔서 여쭤볼 계획.
