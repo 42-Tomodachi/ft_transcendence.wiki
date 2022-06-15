@@ -86,3 +86,14 @@
 - `kankim:` 조만간 로그인 구현 코드에 JWT 토큰 기능 추가하여 github에 업로드 하겠음.
 - `jihokim:` github 브랜치 머지 프로세스는 `각자 브랜치 -> BE-dev -> BE-main -> main` 순임.
 - `ulee:` socket.io 구현을 위해 프론트와 백앤드의 상호작용 프로세스를 알아야 할 것 같은데, dhyeon님이 socket.io사용 경험이 있다 하셔서 여쭤볼 계획.
+
+<br>
+
+## 2022-06-15(수) 회의록
+
+**회의 내용**
+- `kankim:` JWT 토큰 구현 완료, 좀 더 다듬고 다시 업데이트 할 예정.
+- `ulee:` 계속 nestJS 공부 중, 다음 주에 socket.io 예제 위주로 강의 할 수 있도록 준비해 보겠음.
+- `jihokim:` AWS서버 배포 준비 하는 중, webserv 이번 주 안에 끝내보도록 하겠음.
+- `seungyel:` 이메일 인증 구현 중, github 사용법 익혀보도록 하겠음.
+- `ulee:` github이슈 이용하여 일정관리 해보자.
