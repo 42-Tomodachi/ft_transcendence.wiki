@@ -95,5 +95,5 @@
 - `kankim:` JWT 토큰 구현 완료, 좀 더 다듬고 다시 업데이트 할 예정.
 - `ulee:` 계속 nestJS 공부 중, 다음 주에 socket.io 예제 위주로 강의 할 수 있도록 준비해 보겠음.
 - `jihokim:` AWS서버 배포 준비 하는 중, webserv 이번 주 안에 끝내보도록 하겠음.
-- `seungyel:` 이메일 인증 구현 중, github 사용법 익혀보도록 하겠음.
+- `seungyel:` 이메일 인증 구현 중, git 사용법에 대해 추가로 공부해 볼 예정.
 - `ulee:` github이슈 이용하여 일정관리 해보자.
