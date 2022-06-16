@@ -105,5 +105,5 @@
 **회의 내용**
 - `kankim:` 풀 리퀘스트 올린것들 리뷰 부탁함. ~19일(일) 까지 가족행사 참석.
 - `jihokim:` AWS 도커 관련해서 추가적으로 공부해 보겠음, webserv 통과 임박. 
-- `seungyel:` 이메일 인증 구현 중에 발생한 오류 해결 중.
+- `seungyel:` 이메일 인증 구현 중에 발생한 오류 해결 중. [관련 내용](https://github.com/42-Tomodachi/ft_transcendence/discussions/37)
 - `ulee:` 18일(토)에 에비군 참석, nest 구조 숙지하였고 내일부터 socket.io 구현 코드 작성예정.
