@@ -55,7 +55,7 @@ export default SomeComponent;
 - PascalCase
 - props 의 Interface 를 선언할때 : **[컴포넌트명]Props** ( ex : `ChatProps` )
   - props 의 Interface 의 경우 해당 컴포넌트 파일 상단에 Interface 정의 (export 하지 않음)
-- 기본 Interface 의 경우 : **[이름]Interface** ( ex: `UserInterface` )
+- 기본 Interface 의 경우 : **I[이름]** ( ex: `IUser` )
 
 ### Type
 - **[이름]Type** ( ex : `ReplyType` )
