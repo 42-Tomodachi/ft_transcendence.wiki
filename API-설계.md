@@ -158,6 +158,7 @@ return
 GET
 
 users/email
+
 parameter
 ```
 ```
@@ -168,6 +169,7 @@ return
 POST
 
 users/emailVerify
+
 parameter
 ```
 "code" : number
@@ -180,6 +182,7 @@ return
 POST
 
 users/emailAuthSetup
+
 parameter
 ```
 ```
