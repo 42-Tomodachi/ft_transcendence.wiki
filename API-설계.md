@@ -151,6 +151,11 @@ return
 
 그 외 secondAuth나 logut은 문서적힌게 없어서 ㅎㅎ;;
 
+***
+
+
+
+
 socket으로 관리해야하는 데이터
 
 - 전체 유저 리스트
