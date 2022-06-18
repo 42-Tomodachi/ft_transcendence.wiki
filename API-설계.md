@@ -161,9 +161,13 @@ users/email
 
 parameter
 ```
+{
+"email" : string
+}
 ```
 return
 ```
+bool
 ```
 
 POST
