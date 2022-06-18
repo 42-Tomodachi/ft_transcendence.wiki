@@ -149,12 +149,41 @@ return
 ```
 최신순, 최대 10개까지
 
-그 외 secondAuth나 logut은 문서적힌게 없어서 ㅎㅎ;;
+
+
 
 ***
+### secondAuth
+GET
+users/email
+parameter
+```
+```
+return
+```
+```
 
+POST
+users/emailVerify
+parameter
+```
+"code" : number
+```
+return
+```
+"success" : bool
+```
 
+POST
+users/emailAuthSetup
+parameter
+```
+```
+return
+```
+```
 
+***
 
 socket으로 관리해야하는 데이터
 
