@@ -154,7 +154,9 @@ return
 
 ***
 ### secondAuth
+
 GET
+
 users/email
 parameter
 ```
@@ -164,6 +166,7 @@ return
 ```
 
 POST
+
 users/emailVerify
 parameter
 ```
@@ -175,6 +178,7 @@ return
 ```
 
 POST
+
 users/emailAuthSetup
 parameter
 ```
