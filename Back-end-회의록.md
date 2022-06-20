@@ -107,3 +107,12 @@
 - `jihokim:` AWS 도커 관련해서 추가적으로 공부해 보겠음, webserv 통과 임박. 
 - `seungyel:` 이메일 인증 구현 중에 발생한 오류 해결 중. [관련 내용](https://github.com/42-Tomodachi/ft_transcendence/discussions/37)
 - `ulee:` 18일(토)에 에비군 참석, nest 구조 숙지하였고 내일부터 socket.io 구현 코드 작성예정.
+
+<br>
+
+## 2022-06-20(월) 회의록
+- `ulee:` socket.io사용 관련해서도 백엔드와 프론트 합의가 필요한 부분들이 있음.
+- `sgang` 22일(수) 부터 오프라인으로 모여서 해야할 듯.
+- `kankim:` 22일(수) 전까지 현재 백엔드 PR들 정리해야 함.
+- `kankim:` ulee-소켓, seunyel+kankim-API구현, jihojim-도커 배포 관련하여 공부 계속하면 될 듯.
+- `jihokim:` [통합 PR](https://github.com/42-Tomodachi/ft_transcendence/pull/46)에 그동안의 PR들 통합되어 있으니 여기에 리뷰 부탁함.
