@@ -364,7 +364,7 @@
       - 프론트팀 작업진행을 위한 자료조사 예정.
 
     - sgang
-      - '프로필보기'룰 포함한 기본 모달제작 완료 (merge, [FE] ShowProfile(Modal) UI 제작 #44)
+      - '프로필보기'를 포함한 기본 모달제작 완료 (merge, [FE] ShowProfile(Modal) UI 제작 #44)
       - irc 병행 예정
 
     - junselee
