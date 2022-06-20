@@ -297,7 +297,7 @@
 
 ## 2022-06-16(목) 9차 회의록
 
-<details open>
+<details>
 <summary>open/close</summary>
 <div markdown="1">
 
@@ -329,6 +329,70 @@
 <br>
 
 > 📣 전체회의에서 깃허브 풀 리퀘스트에 대한 mosong님 소개가 있었습니다. 팀간협업을 위한 준비를 이번주내(6월19일)로 완료할 수 있도록 합니다. 내일(6월17일)은 회의가 없습니다.
+
+</div>
+</details>
+
+## 2022-06-16(목) 9차 회의록
+
+<details open>
+<summary>open/close</summary>
+<div markdown="1">
+
+## 1. 회의 주제
+- 상황공유 & 계획
+
+<br>
+
+## 2. 회의 내용
+
+### 상황공유 & 계획
+
+- 공통
+  - 뒤로가기 버튼에 대한 동작처리 필수사항을 위해 useHistory hook 관련동작 자료조사
+  - Canvas로 웹페이지 그래픽작업하기 전 선행할 개인과제 [공튀기기]([chanho-yoon.github.io/javascript/js-canvas-ball-bounce/](http://chanho-yoon.github.io/javascript/js-canvas-ball-bounce/)).
+
+- 개인
+    - dhyeon
+      - 채팅룸 페이지제작 완료 (merge, [FE] ChatRoom 페이지 제작 #43)
+      - 간단한 수정사항 반영중
+        - 이슈페이지에있는 "자잘하게 수정해야될것들." 참고
+
+    - mosong
+      - 웹서브 프로젝트 통과.
+      - 닉네임 페이지제작 요청사항 반영 및 완료대기중 (pull requests, [FE] make nickname page #25)
+      - 프론트팀 작업진행을 위한 자료조사 예정.
+
+    - sgang
+      - '프로필보기'룰 포함한 기본 모달제작 완료 (merge, [FE] ShowProfile(Modal) UI 제작 #44)
+      - irc 병행 예정
+
+    - junselee
+      - 2차인증창  풀리퀘스트 후 리뷰요청사항 반영중 (2차)
+      - 유저리스트창 풀리퀘스트 후 리뷰요청사항 반영중 (1차)
+      - 요청사항 반영 후 containers 병행 예정
+
+<br>
+
+> 📣 프론트엔드 주요알림
+- 인터페이스 관련 컨벤션이 수정되었습니다.
+```
+...
+
+Interface
+PascalCase
+props 의 Interface 를 선언할때 : [컴포넌트명]Props ( ex : ChatProps )
+props 의 Interface 의 경우 해당 컴포넌트 파일 상단에 Interface 정의 (export 하지 않음)
+기본 Interface 의 경우 : I[이름] ( ex: IUser )
+
+...
+```
+- 수요일부터 오프라인으로 협업이 진행됩니다. 구체적인 일정은 미정이나 백엔드팀과 명세 및 작업을 동시에 진행할 계획입니다.
+- 소켓통신에대해서는 인게임한정으로, 유저간 소통(채팅, 디엠)에 대해서는 디비에 데이터를 저장하는 형태로 최초 합의합니다.
+- 팀회의에서 구현 필수사항인 프로필기본이미지를 인트라사진을 받아올것인지에 대해 토의가 있었고 추후 백엔드팀과 합의가 필요합니다.
+- 디자인 구현할때 크로스브라우징 체크 부탁드립니다.
+  - [CSS 브라우저별 적용 가능확인 사이트](https://caniuse.com).
+
 
 </div>
 </details>
