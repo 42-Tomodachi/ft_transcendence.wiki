@@ -114,5 +114,5 @@
 - `ulee:` socket.io사용 관련해서도 백엔드와 프론트 합의가 필요한 부분들이 있음.
 - `sgang` 22일(수) 부터 오프라인으로 모여서 해야할 듯.
 - `kankim:` 22일(수) 전까지 현재 백엔드 PR들 정리해야 함.
-- `kankim:` ulee-소켓, seunyel+kankim-API구현, jihojim-도커 배포 관련하여 공부 계속하면 될 듯.
+- `kankim:` 22일(수) 전까지 ulee-소켓, seunyel+kankim-API구현, jihojim-도커 배포 관련하여 공부 계속하면 될 듯.
 - `jihokim:` [통합 PR](https://github.com/42-Tomodachi/ft_transcendence/pull/46)에 그동안의 PR들 통합되어 있으니 여기에 리뷰 부탁함.
