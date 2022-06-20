@@ -333,7 +333,7 @@
 </div>
 </details>
 
-## 2022-06-16(목) 9차 회의록
+## 2022-06-20(월) 10차 회의록
 
 <details open>
 <summary>open/close</summary>
