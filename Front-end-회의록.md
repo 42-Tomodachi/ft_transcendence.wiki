@@ -335,7 +335,7 @@
 
 ## 2022-06-20(월) 10차 회의록
 
-<details open>
+<details>
 <summary>open/close</summary>
 <div markdown="1">
 
@@ -392,6 +392,50 @@ props 의 Interface 의 경우 해당 컴포넌트 파일 상단에 Interface �
 - 팀회의에서 구현 필수사항인 프로필기본이미지를 인트라사진을 받아올것인지에 대해 토의가 있었고 추후 백엔드팀과 합의가 필요합니다.
 - 디자인 구현할때 크로스브라우징 체크 부탁드립니다.
   - [CSS 브라우저별 적용 가능확인 사이트](https://caniuse.com).
+
+
+</div>
+</details>
+
+## 2022-06-21(화) 11차 회의록
+
+<details open>
+<summary>open/close</summary>
+<div markdown="1">
+
+## 1. 회의 주제
+- 상황공유 & 계획
+
+<br>
+
+## 2. 회의 내용
+
+### 상황공유 & 계획
+
+- 공통
+  - 뒤로가기 버튼에 대한 동작처리 필수사항을 위해 useHistory hook 관련동작조사
+  - Canvas로 웹페이지 그래픽작업하기 전 선행할 개인과제 [공튀기기]([chanho-yoon.github.io/javascript/js-canvas-ball-bounce/](http://chanho-yoon.github.io/javascript/js-canvas-ball-bounce/)).
+
+- 개인
+    - dhyeon
+      - 간단한 수정사항 완료, 리뷰받는중 (pull requests, FE-chore)
+
+    - mosong
+      - 닉네임 페이지제작 완료 (merge, [FE] make nickname page #25)
+      - 프론트팀 작업진행을 위한 자료조사 예정.
+
+    - sgang
+      - 추가 모달제작 새벽중 풀리퀘스트 예정 (FE-#45-Make-MakeRoom-Modal)
+      - irc 병행중 (21일 ~)
+
+    - junselee
+      - 2차인증창 & 유저리스트창완료 (merge, [FE] TEST: 2차인증창 & 유저리스트창 #13)
+      - containers 병행중 (21일 ~)
+
+<br>
+
+> 📣  6월22일 오프라인 협업 있습니다.(백엔드 & 프론트엔드) 6월22일 수요일 서초클러스터 7클러스터 회의실(14:00 ~ 18:00). 백엔드팀과는 api관련 합의가 있을 예정이고, 합의진행정도에따라 프론트팀은 별도로 canvas 관련 스터디 함께 진행합니다. 기초적인동작 확인 후 트렌센던스 프로젝트에 맞게 응용 및 적용합니다. 
+
 
 
 </div>
