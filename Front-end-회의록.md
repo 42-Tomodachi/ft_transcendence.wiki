@@ -405,7 +405,6 @@ props 의 Interface 의 경우 해당 컴포넌트 파일 상단에 Interface �
 
 ## 1. 회의 주제
 - 상황공유 & 계획
-
 <br>
 
 ## 2. 회의 내용
@@ -418,7 +417,7 @@ props 의 Interface 의 경우 해당 컴포넌트 파일 상단에 Interface �
 
 - 개인
     - dhyeon
-      - 간단한 수정사항 완료, 리뷰받는중 (pull requests, FE-chore)
+      - 간단한 수정사항 적용완료, 리뷰받는중 (pull requests, FE-chore)
 
     - mosong
       - 닉네임 페이지제작 완료 (merge, [FE] make nickname page #25)
