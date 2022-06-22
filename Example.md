@@ -11,6 +11,9 @@ GET auth/oauthPage
 
 <img width="864" alt="스크린샷 2022-06-22 오후 3 44 11" src="https://user-images.githubusercontent.com/65284056/174961668-31847eeb-4b82-4e61-b220-2629f10ada18.png">
 
+POST auth/singUp
+<img width="844" alt="스크린샷 2022-06-22 오후 4 56 53" src="https://user-images.githubusercontent.com/65284056/174975594-3a27be05-ff7e-402d-8d0f-89973caade3a.png">
+
 
 ***
 GET users/email
