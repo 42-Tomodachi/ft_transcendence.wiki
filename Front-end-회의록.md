@@ -413,7 +413,7 @@ props 의 Interface 의 경우 해당 컴포넌트 파일 상단에 Interface �
 
 - 공통
   - 뒤로가기 버튼에 대한 동작처리 필수사항을 위해 useHistory hook 관련동작조사
-  - Canvas로 웹페이지 그래픽작업하기 전 선행할 개인과제 [공튀기기]([chanho-yoon.github.io/javascript/js-canvas-ball-bounce/](http://chanho-yoon.github.io/javascript/js-canvas-ball-bounce/)).
+  - Canvas로 웹페이지 그래픽작업하기 전 선행할 개인과제 [공튀기기](chanho-yoon.github.io/javascript/js-canvas-ball-bounce/](http://chanho-yoon.github.io/javascript/js-canvas-ball-bounce/)).
 
 - 개인
     - dhyeon
